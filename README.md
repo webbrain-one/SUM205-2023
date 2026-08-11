@@ -1,5 +1,7 @@
+
+
 # SUM205-2023
-teaching repository for Digital Design
+Teaching repository for Digital Design
 
 Here are the links we will use today:
 - [AthensLabs Ethereum Companion](https://athenslab.github.io/Ethereum-Companion/)
